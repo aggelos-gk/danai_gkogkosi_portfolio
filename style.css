@@ -696,7 +696,8 @@ header.scrolled .navbar {
     line-height: 1.45;
 }
 
-.portfolio-item:hover .portfolio-overlay {
+.portfolio-item:hover .portfolio-overlay,
+.portfolio-item:focus-visible .portfolio-overlay {
     opacity: 1;
     transform: translateY(0);
 }
